@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 4,
   "name": "Working English — Efectos",
   "grid": {
     "cols": 8,
@@ -504,6 +504,580 @@
         },
         {
           "id": "a7b1fa0d-8e6f-4a6b-9823-e30711300dbf",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        }
+      ]
+    },
+    {
+      "id": "50907145-8848-4a41-999a-906c42679597",
+      "name": "Logros",
+      "buttons": [
+        {
+          "id": "edd202ab-c90a-42d1-bed5-54020fc1f24a",
+          "label": "Correcto",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Correcto.json",
+          "sound": "Correcto.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "1eab8473-441b-4fbe-a3bc-bd524ddeae29",
+          "label": "Incorrecto",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Incorrecto.json",
+          "sound": "Incorrecto.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "725d1e2e-00dd-44f6-be91-1a2134a1577d",
+          "label": "Pulgar arriba",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Pulgar arriba.json",
+          "sound": "Pulgar arriba.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "37e1fa20-10d1-4da8-8d99-126d9d8bfeae",
+          "label": "Good job",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Good job.json",
+          "sound": "Good job.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "9c56548b-81eb-4326-aa4e-58733c37a7e6",
+          "label": "Wow",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Wow.json",
+          "sound": "Wow.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "00b63d34-9e49-4d43-8063-2dd0d2324481",
+          "label": "Up",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Up.json",
+          "sound": "Up.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "6543bd67-7db2-4755-a04e-7913e820dc28",
+          "label": "Nivel subido",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Nivel subido.json",
+          "sound": "Nivel subido.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "8b8171be-bee5-43a8-a174-d4d0c976dc48",
+          "label": "Desbloqueado",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Desbloqueado.json",
+          "sound": "Desbloqueado.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "451347a6-4f8f-4452-b766-6dd4c677f1e1",
+          "label": "3 estrellas",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "3 estrellas.json",
+          "sound": "3 estrellas.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "42c3de32-ab3c-474f-abd0-6c0028ec0ce6",
+          "label": "Trofeo",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Trofeo.json",
+          "sound": "Trofeo.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "9148831e-5ec4-4d79-a8e0-39d6b825fab9",
+          "label": "Copa",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Copa.json",
+          "sound": "Copa.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "b849a5b9-2636-4a6c-a341-34ef3061dcf4",
+          "label": "Medalla",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Medalla.json",
+          "sound": "Medalla.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "155286fb-31f3-4d14-a4f6-68b84ec96a05",
+          "label": "Podio",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Podio.json",
+          "sound": "Podio.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "2e0c7698-f422-44ee-be77-b5141ca61a8d",
+          "label": "Campeon",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Campeon.json",
+          "sound": "Campeon.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "8143e9f8-9edd-466a-a50a-6ca326f159c1",
+          "label": "Corona",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Corona.json",
+          "sound": "Corona.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "1343e4ac-c400-49e6-958a-8e3fd05b501d",
+          "label": "Diana",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Diana.json",
+          "sound": "Diana.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "be9aaca3-000c-4402-8df1-6f0f3198adfb",
+          "label": "Racha",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Racha.json",
+          "sound": "Racha.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "d48fd633-e922-46f5-9582-cef73c4c02d0",
+          "label": "Cronometro",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Cronometro.json",
+          "sound": "Cronometro.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "e3fd859d-4ab6-4893-bff1-11dec825330e",
+          "label": "3 2 1 GO",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "3 2 1 GO.json",
+          "sound": "3 2 1 GO.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "538b1a89-10b2-4d8d-b5ac-265ae688ff12",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "56c0cc1a-a3fe-46da-b42f-7ed32979db7f",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "6fd78df8-4ed2-4922-a246-1b0d1e16b15a",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "7c908fa2-ad11-4e7f-a844-3f5610429ae7",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "e02400d6-7a35-44da-bcaf-7650e08ea58b",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "3b64212e-cd2f-4b88-ba34-aedd127f1dcb",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "51df8292-1241-45eb-ba2c-689cc8af1f10",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "3a5f8960-c460-4d0f-b677-b335afe9ddc1",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "6f52b78a-05d6-4106-ad99-3a7963d0066e",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "d97130ac-10cf-4f8c-bcd7-5e3445d4fe80",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "8fd96366-ed5e-431f-a0d5-618e0e351e03",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "3d5db3a2-abb7-482f-8d36-b775af68d70b",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "096c92f3-4cd4-47ad-8df6-a7629383e9fa",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        }
+      ]
+    },
+    {
+      "id": "852859c9-018a-4114-aaab-be62ae66d7e9",
+      "name": "Fiesta y emociones",
+      "buttons": [
+        {
+          "id": "55f49cc0-cc9d-4b5d-9f17-11f60580c648",
+          "label": "Aplausos",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Aplausos.json",
+          "sound": "Aplausos.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "5668b765-9e6c-4cf2-bbe3-64ae09bee34b",
+          "label": "Confeti",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Confeti.json",
+          "sound": "Confeti.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "85ca573c-2f10-404f-94ca-b7f54cd35a6b",
+          "label": "Cañon de confeti",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Canon de confeti.json",
+          "sound": "Canon de confeti.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "86855e7c-d5f5-46e1-8e88-c88ad7968151",
+          "label": "Lluvia de confeti",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Lluvia de confeti.json",
+          "sound": "Lluvia de confeti.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "d95c95ef-7dbc-46a9-bc45-02dad840c1c0",
+          "label": "Fuegos artificiales",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Fuegos artificiales.json",
+          "sound": "Fuegos artificiales.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "7c19e14b-4570-4324-84f8-9cd627c287e3",
+          "label": "Globos",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Globos.json",
+          "sound": "Globos.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "d7bfa223-544d-43a0-80d6-c4e9e49985a0",
+          "label": "Globo pop",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Globo pop.json",
+          "sound": "Globo pop.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "40a68e32-743c-47b2-a2f4-8d6d60a5f0bd",
+          "label": "Gorro de fiesta",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Gorro de fiesta.json",
+          "sound": "Gorro de fiesta.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "a099623c-ea90-4cfd-845f-7799e354deb1",
+          "label": "Estrella",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Estrella.json",
+          "sound": "Estrella.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "0f6d3eda-6575-4073-8ebf-7556e7ad3a4a",
+          "label": "Estrella fugaz",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Estrella fugaz.json",
+          "sound": "Estrella fugaz.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "10c1d7e1-63f0-48d1-9672-3acdf2111683",
+          "label": "Lluvia de estrellas",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Lluvia de estrellas.json",
+          "sound": "Lluvia de estrellas.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "9ecb9d0f-266a-4070-985a-3a29127e7ad1",
+          "label": "Emoji estrellas",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Emoji estrellas.json",
+          "sound": "Emoji estrellas.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "361d60b8-9bfa-42ac-83da-83a6a136e1db",
+          "label": "Emoji feliz",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Emoji feliz.json",
+          "sound": "Emoji feliz.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "f6ebeec8-606d-47f7-85fc-0a6162ef5b87",
+          "label": "Emoji risa",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Emoji risa.json",
+          "sound": "Emoji risa.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "dd39ea66-b0f0-4040-8ebb-344200430a4b",
+          "label": "Emoji triste",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Emoji triste.json",
+          "sound": "Emoji triste.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "d3aca09c-9071-4fdd-80ff-8e3c422c24dd",
+          "label": "Pensando",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Pensando.json",
+          "sound": "Pensando.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "c007f42a-8ecb-460e-b137-2a9734c024d2",
+          "label": "Cohete",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Cohete.json",
+          "sound": "Cohete.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "ef2b3a88-462c-400b-99b1-fae1be6fb50d",
+          "label": "Caja sorpresa",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Caja sorpresa.json",
+          "sound": "Caja sorpresa.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "25047fbb-1663-4193-b759-7393e1a66797",
+          "label": "Tambor",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Tambor.json",
+          "sound": "Tambor.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "759ffbe1-35cf-4bb1-9d51-641455db58c6",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "10fc40f3-f893-4d04-8c87-54a193858de2",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "43f6d846-d307-4502-8b18-51032d99cb05",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "4378db4f-91d3-4f33-8d12-8b4a5085253b",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "e0a35502-0a51-4194-a494-9cc2982c1f69",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "e82a8e45-d76e-4396-a7ce-31a302573e7a",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "4429d69d-9fbc-4abd-89f9-a41f4f4b9afb",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "567281e1-91f8-4d24-a091-451f8f8ba059",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "cac7c374-d05d-4c98-8003-b973a5888103",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "2d21151b-5ecb-4727-87d3-c84a1baeece5",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "7b0e43f2-86eb-4d32-915b-1594313e1fbe",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "e198a710-d44b-4286-a8ea-5bf7decf74b6",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "15f0cabd-e4c2-4c74-9256-1575101f4bed",
           "label": "",
           "color": "#171b22",
           "loop": false,

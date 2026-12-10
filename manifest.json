@@ -1,8 +1,65 @@
 {
-  "version": 5,
+  "version": 6,
   "asset_key_id": "k1",
-  "generated_at": "2026-12-10T03:06:55.240Z",
+  "generated_at": "2026-12-10T18:36:08.670Z",
   "assets": [
+    {
+      "id": "3-2-1-go",
+      "name": "3 2 1 GO",
+      "kind": "lottie",
+      "file": "3 2 1 GO.json",
+      "enc": "assets/3 2 1 GO.json.enc",
+      "sha256": "874b81a6da154026142e66cb109292d9db1bd590fe8b75f128745c4f62e5c920",
+      "size": 166954,
+      "sound": "3 2 1 GO.mp3"
+    },
+    {
+      "id": "3-2-1-go",
+      "name": "3 2 1 GO",
+      "kind": "sound",
+      "file": "3 2 1 GO.mp3",
+      "enc": "assets/3 2 1 GO.mp3.enc",
+      "sha256": "33256d4c85448d318472504d08122294da9c2e194ee3da06f6eb8cab508be7f5",
+      "size": 102889
+    },
+    {
+      "id": "3-estrellas",
+      "name": "3 estrellas",
+      "kind": "lottie",
+      "file": "3 estrellas.json",
+      "enc": "assets/3 estrellas.json.enc",
+      "sha256": "6ac091a03a3891de048ad24244a5653a22f8ed7dcdc89ec04b47b8ad012a8a4e",
+      "size": 103931,
+      "sound": "3 estrellas.mp3"
+    },
+    {
+      "id": "3-estrellas",
+      "name": "3 estrellas",
+      "kind": "sound",
+      "file": "3 estrellas.mp3",
+      "enc": "assets/3 estrellas.mp3.enc",
+      "sha256": "a3f82df34edce4471dcf2dc17a6c0521bbb5728166c978ba0ef592c2fda89a20",
+      "size": 57673
+    },
+    {
+      "id": "aplausos",
+      "name": "Aplausos",
+      "kind": "lottie",
+      "file": "Aplausos.json",
+      "enc": "assets/Aplausos.json.enc",
+      "sha256": "61228ec58d1634121e2f906d507274241aee7494c2f1b2ca355f237e2c495992",
+      "size": 74798,
+      "sound": "Aplausos.mp3"
+    },
+    {
+      "id": "aplausos",
+      "name": "Aplausos",
+      "kind": "sound",
+      "file": "Aplausos.mp3",
+      "enc": "assets/Aplausos.mp3.enc",
+      "sha256": "c1d76d3c76d64e1fb662d6039828071175bbd8a306f3888b3691a60c2e277856",
+      "size": 69817
+    },
     {
       "id": "aplausos",
       "name": "Aplausos",
@@ -56,6 +113,63 @@
       "preview": "Bye Bye.preview.webp",
       "previewEnc": "assets/Bye Bye.preview.webp.enc",
       "previewSha256": "9b125cf0ff349e4481dd90a0a888c62dcb99e9e7503d2516a7d820a88c42e6a1"
+    },
+    {
+      "id": "caja-sorpresa",
+      "name": "Caja sorpresa",
+      "kind": "lottie",
+      "file": "Caja sorpresa.json",
+      "enc": "assets/Caja sorpresa.json.enc",
+      "sha256": "309d9550b88273642f2f67d868be4640a521c721b492dcfd40c5f1076779f4d2",
+      "size": 343972,
+      "sound": "Caja sorpresa.mp3"
+    },
+    {
+      "id": "caja-sorpresa",
+      "name": "Caja sorpresa",
+      "kind": "sound",
+      "file": "Caja sorpresa.mp3",
+      "enc": "assets/Caja sorpresa.mp3.enc",
+      "sha256": "d63ec5f06882c70d87a1da950e34bf107e64cc7bf6f65e3118496f26dce8e5c5",
+      "size": 95593
+    },
+    {
+      "id": "campeon",
+      "name": "Campeon",
+      "kind": "lottie",
+      "file": "Campeon.json",
+      "enc": "assets/Campeon.json.enc",
+      "sha256": "9f8eb3caf48924b045124c0a3607f2dbc6977c25a5e0a24a970b54c36a566cd9",
+      "size": 109657,
+      "sound": "Campeon.mp3"
+    },
+    {
+      "id": "campeon",
+      "name": "Campeon",
+      "kind": "sound",
+      "file": "Campeon.mp3",
+      "enc": "assets/Campeon.mp3.enc",
+      "sha256": "4721a919aedf3678a2b286dce6cb18618681046daf1034c0d8e848e154e56394",
+      "size": 80809
+    },
+    {
+      "id": "canon-de-confeti",
+      "name": "Canon de confeti",
+      "kind": "lottie",
+      "file": "Canon de confeti.json",
+      "enc": "assets/Canon de confeti.json.enc",
+      "sha256": "b8c36a4333a54de7fb3a6a0915468a114aea36e506075ec71792f05b1afa331f",
+      "size": 537977,
+      "sound": "Canon de confeti.mp3"
+    },
+    {
+      "id": "canon-de-confeti",
+      "name": "Canon de confeti",
+      "kind": "sound",
+      "file": "Canon de confeti.mp3",
+      "enc": "assets/Canon de confeti.mp3.enc",
+      "sha256": "73664b09af4a48c660f73f6327d4109ed45006e7b241c30f651745b798d0ab03",
+      "size": 58873
     },
     {
       "id": "cartoon-male-yeah",
@@ -139,6 +253,25 @@
       "size": 235783
     },
     {
+      "id": "cohete",
+      "name": "Cohete",
+      "kind": "lottie",
+      "file": "Cohete.json",
+      "enc": "assets/Cohete.json.enc",
+      "sha256": "f3d033725c446bd64b66ce67072a2a9776fb3209f6315eeb93a0f189be54e2e1",
+      "size": 107802,
+      "sound": "Cohete.mp3"
+    },
+    {
+      "id": "cohete",
+      "name": "Cohete",
+      "kind": "sound",
+      "file": "Cohete.mp3",
+      "enc": "assets/Cohete.mp3.enc",
+      "sha256": "da3965e91d937c69b5038e048716c4db1e8fcc073aec72e0f210b806cf8bca62",
+      "size": 89497
+    },
+    {
       "id": "come-and-get-your-love-redbone-subtitulado-al-espa-ol",
       "name": "Come And Get Your Love Redbone subtitulado al español",
       "kind": "sound",
@@ -157,6 +290,101 @@
       "size": 2318880
     },
     {
+      "id": "confeti",
+      "name": "Confeti",
+      "kind": "lottie",
+      "file": "Confeti.json",
+      "enc": "assets/Confeti.json.enc",
+      "sha256": "42c79bbf411f263a7047a735f6fa1b666b25839d0e82e67249a658fe2c49acc0",
+      "size": 156682,
+      "sound": "Confeti.mp3"
+    },
+    {
+      "id": "confeti",
+      "name": "Confeti",
+      "kind": "sound",
+      "file": "Confeti.mp3",
+      "enc": "assets/Confeti.mp3.enc",
+      "sha256": "791111522c951522ea1b860971328b0e5023d1d4b207148f402de9ec508dff93",
+      "size": 59881
+    },
+    {
+      "id": "copa",
+      "name": "Copa",
+      "kind": "lottie",
+      "file": "Copa.json",
+      "enc": "assets/Copa.json.enc",
+      "sha256": "3f3ba9a56e241d1eeeb2076dc1723bc1870a767746b9aa414647d3e36795d90c",
+      "size": 190125,
+      "sound": "Copa.mp3"
+    },
+    {
+      "id": "copa",
+      "name": "Copa",
+      "kind": "sound",
+      "file": "Copa.mp3",
+      "enc": "assets/Copa.mp3.enc",
+      "sha256": "a5b88108fbaf964d6f50dab03f3e90bde09b90ca40b115864bcd57ee2f387b1c",
+      "size": 113065
+    },
+    {
+      "id": "corona",
+      "name": "Corona",
+      "kind": "lottie",
+      "file": "Corona.json",
+      "enc": "assets/Corona.json.enc",
+      "sha256": "36fff02b925a8d16fbb44684991baca4c57aa7f05484f3de6813700900bda9c7",
+      "size": 64474,
+      "sound": "Corona.mp3"
+    },
+    {
+      "id": "corona",
+      "name": "Corona",
+      "kind": "sound",
+      "file": "Corona.mp3",
+      "enc": "assets/Corona.mp3.enc",
+      "sha256": "8c43b31afa0aa1a7a0752efbe9ba980fc59ae4d51453834f9540c72d329baeb9",
+      "size": 100969
+    },
+    {
+      "id": "correcto",
+      "name": "Correcto",
+      "kind": "lottie",
+      "file": "Correcto.json",
+      "enc": "assets/Correcto.json.enc",
+      "sha256": "55de139cda2cb0f7dc4ff624d7249f6d086f349ebb5ef512f1dfb8c3607042ef",
+      "size": 44213,
+      "sound": "Correcto.mp3"
+    },
+    {
+      "id": "correcto",
+      "name": "Correcto",
+      "kind": "sound",
+      "file": "Correcto.mp3",
+      "enc": "assets/Correcto.mp3.enc",
+      "sha256": "b9933f7e86416ac6ac1bdb4dd8e4cebb8ad109fce59c1798edb5c5f8ffa2fc66",
+      "size": 49033
+    },
+    {
+      "id": "cronometro",
+      "name": "Cronometro",
+      "kind": "lottie",
+      "file": "Cronometro.json",
+      "enc": "assets/Cronometro.json.enc",
+      "sha256": "e98947df88a0d67bf4235a93f4b67e3b356aeba5102debf629b3ee02b9d8a5c6",
+      "size": 51127,
+      "sound": "Cronometro.mp3"
+    },
+    {
+      "id": "cronometro",
+      "name": "Cronometro",
+      "kind": "sound",
+      "file": "Cronometro.mp3",
+      "enc": "assets/Cronometro.mp3.enc",
+      "sha256": "4b4a3e9bce3672e998ee6b890fe9add5528fa4d398a4a4a3c2792d228416289b",
+      "size": 98521
+    },
+    {
       "id": "dark-ambient-suspense-tension",
       "name": "Dark Ambient Suspense Tension",
       "kind": "sound",
@@ -164,6 +392,44 @@
       "enc": "assets/Dark Ambient Suspense Tension.mp3.enc",
       "sha256": "929cf163e119836b1040887a162daf1b005c24768550fe68d28a535eb6792863",
       "size": 1681106
+    },
+    {
+      "id": "desbloqueado",
+      "name": "Desbloqueado",
+      "kind": "lottie",
+      "file": "Desbloqueado.json",
+      "enc": "assets/Desbloqueado.json.enc",
+      "sha256": "3d0e8e2ea245cb02d2eb97e516706a5f6ee0b1a26ccb4647c3295a2d5a9bdbc3",
+      "size": 46632,
+      "sound": "Desbloqueado.mp3"
+    },
+    {
+      "id": "desbloqueado",
+      "name": "Desbloqueado",
+      "kind": "sound",
+      "file": "Desbloqueado.mp3",
+      "enc": "assets/Desbloqueado.mp3.enc",
+      "sha256": "ea06998cdaf46827ff31a32faae36278fcb2a436d4bd147f1c7eee903a004d59",
+      "size": 84361
+    },
+    {
+      "id": "diana",
+      "name": "Diana",
+      "kind": "lottie",
+      "file": "Diana.json",
+      "enc": "assets/Diana.json.enc",
+      "sha256": "e6718d974600c7e53fdae2e1a101c85cc7e048640c0dfe40080c61ddf152c18c",
+      "size": 54671,
+      "sound": "Diana.mp3"
+    },
+    {
+      "id": "diana",
+      "name": "Diana",
+      "kind": "sound",
+      "file": "Diana.mp3",
+      "enc": "assets/Diana.mp3.enc",
+      "sha256": "5643dbea2369ed50f6a6a50ce9c4d2f6bb2d49fc1dd88a912050420abd178867",
+      "size": 59113
     },
     {
       "id": "dinero",
@@ -193,6 +459,82 @@
       "size": 74247
     },
     {
+      "id": "emoji-estrellas",
+      "name": "Emoji estrellas",
+      "kind": "lottie",
+      "file": "Emoji estrellas.json",
+      "enc": "assets/Emoji estrellas.json.enc",
+      "sha256": "8d762f1941972894b8c11acbab61d238c898d6b4247d0e199642c632e0186cb8",
+      "size": 52660,
+      "sound": "Emoji estrellas.mp3"
+    },
+    {
+      "id": "emoji-estrellas",
+      "name": "Emoji estrellas",
+      "kind": "sound",
+      "file": "Emoji estrellas.mp3",
+      "enc": "assets/Emoji estrellas.mp3.enc",
+      "sha256": "916bcfd3904e48507abd10c8e7dda297c69d72b71582eae4cd2e1154765ef42c",
+      "size": 48313
+    },
+    {
+      "id": "emoji-feliz",
+      "name": "Emoji feliz",
+      "kind": "lottie",
+      "file": "Emoji feliz.json",
+      "enc": "assets/Emoji feliz.json.enc",
+      "sha256": "bff4630f3cf571a2f8219de51147353b98a232af58c1fe2fcd13e5855fde79ba",
+      "size": 56774,
+      "sound": "Emoji feliz.mp3"
+    },
+    {
+      "id": "emoji-feliz",
+      "name": "Emoji feliz",
+      "kind": "sound",
+      "file": "Emoji feliz.mp3",
+      "enc": "assets/Emoji feliz.mp3.enc",
+      "sha256": "df7b0eaa5e3dafb8cf41c695d1e4c687500f76b87d5e39412f00117989f56f5c",
+      "size": 62281
+    },
+    {
+      "id": "emoji-risa",
+      "name": "Emoji risa",
+      "kind": "lottie",
+      "file": "Emoji risa.json",
+      "enc": "assets/Emoji risa.json.enc",
+      "sha256": "4fa15d930c440c294a73e55e88060262201ad3a3437740a8def9f4cfb949c0f4",
+      "size": 63264,
+      "sound": "Emoji risa.mp3"
+    },
+    {
+      "id": "emoji-risa",
+      "name": "Emoji risa",
+      "kind": "sound",
+      "file": "Emoji risa.mp3",
+      "enc": "assets/Emoji risa.mp3.enc",
+      "sha256": "270b7d0a15649ac048e682061eecb7fc0f39210a60cb51ec8dbaba26712fa562",
+      "size": 49873
+    },
+    {
+      "id": "emoji-triste",
+      "name": "Emoji triste",
+      "kind": "lottie",
+      "file": "Emoji triste.json",
+      "enc": "assets/Emoji triste.json.enc",
+      "sha256": "3df02256760c8d7acc4957e888a99e6b11b10053c603d2d167e71aa3bdf366a7",
+      "size": 69558,
+      "sound": "Emoji triste.mp3"
+    },
+    {
+      "id": "emoji-triste",
+      "name": "Emoji triste",
+      "kind": "sound",
+      "file": "Emoji triste.mp3",
+      "enc": "assets/Emoji triste.mp3.enc",
+      "sha256": "c6bc6e6d9f338f7817b9aefca9fc9d715951113ef25706a8aa618c579ef8e06a",
+      "size": 79945
+    },
+    {
       "id": "epic-hybrid-cinematic-dubstep",
       "name": "Epic Hybrid Cinematic Dubstep",
       "kind": "sound",
@@ -211,6 +553,44 @@
       "size": 447950
     },
     {
+      "id": "estrella",
+      "name": "Estrella",
+      "kind": "lottie",
+      "file": "Estrella.json",
+      "enc": "assets/Estrella.json.enc",
+      "sha256": "0b5e56858a6f52db37a5363ff67a4856f5f3bdbaeaf151a0a7af3b24d1bf926b",
+      "size": 95962,
+      "sound": "Estrella.mp3"
+    },
+    {
+      "id": "estrella",
+      "name": "Estrella",
+      "kind": "sound",
+      "file": "Estrella.mp3",
+      "enc": "assets/Estrella.mp3.enc",
+      "sha256": "197d667c5f27a59ac972e49e51ff1b65b0971ecc52a8f7583c0d9b791daed4ae",
+      "size": 77737
+    },
+    {
+      "id": "estrella-fugaz",
+      "name": "Estrella fugaz",
+      "kind": "lottie",
+      "file": "Estrella fugaz.json",
+      "enc": "assets/Estrella fugaz.json.enc",
+      "sha256": "f1dce6807adf70643e41da2c1f240223c5723f907966a7a8ed84eec856358c2c",
+      "size": 234951,
+      "sound": "Estrella fugaz.mp3"
+    },
+    {
+      "id": "estrella-fugaz",
+      "name": "Estrella fugaz",
+      "kind": "sound",
+      "file": "Estrella fugaz.mp3",
+      "enc": "assets/Estrella fugaz.mp3.enc",
+      "sha256": "a3e317cac57062315e46a296489e1add83fb532032396cb412df89bd43f806a9",
+      "size": 67993
+    },
+    {
       "id": "fart",
       "name": "Fart",
       "kind": "sound",
@@ -218,6 +598,82 @@
       "enc": "assets/Fart.mp3.enc",
       "sha256": "3922c3bda105917f1cb3f01c4448d119b58aaf7a757da1b348d819c156c9ae27",
       "size": 8719
+    },
+    {
+      "id": "fuegos-artificiales",
+      "name": "Fuegos artificiales",
+      "kind": "lottie",
+      "file": "Fuegos artificiales.json",
+      "enc": "assets/Fuegos artificiales.json.enc",
+      "sha256": "3ac223b64484cd1cd3f98ce36b8b02970291c9870761823bfa4389380ccc52f2",
+      "size": 529252,
+      "sound": "Fuegos artificiales.mp3"
+    },
+    {
+      "id": "fuegos-artificiales",
+      "name": "Fuegos artificiales",
+      "kind": "sound",
+      "file": "Fuegos artificiales.mp3",
+      "enc": "assets/Fuegos artificiales.mp3.enc",
+      "sha256": "9590a2ea5786b82dda377c6474aaa089e2c09b233854e666ec7ae3ccb7c836c9",
+      "size": 84649
+    },
+    {
+      "id": "globo-pop",
+      "name": "Globo pop",
+      "kind": "lottie",
+      "file": "Globo pop.json",
+      "enc": "assets/Globo pop.json.enc",
+      "sha256": "5e9f22d480773efc51db053189b11cd54a2289a7dcb85164af862ca46bb1d585",
+      "size": 259600,
+      "sound": "Globo pop.mp3"
+    },
+    {
+      "id": "globo-pop",
+      "name": "Globo pop",
+      "kind": "sound",
+      "file": "Globo pop.mp3",
+      "enc": "assets/Globo pop.mp3.enc",
+      "sha256": "88864ce5d00f974330d1e985e2a1fd1176741cb4a97f84749314c6c6e5de9e44",
+      "size": 74569
+    },
+    {
+      "id": "globos",
+      "name": "Globos",
+      "kind": "lottie",
+      "file": "Globos.json",
+      "enc": "assets/Globos.json.enc",
+      "sha256": "08a27db58baf7334ffeb52bed920eb0052f7d4b8793b08efedc6f19fe571678e",
+      "size": 46108,
+      "sound": "Globos.mp3"
+    },
+    {
+      "id": "globos",
+      "name": "Globos",
+      "kind": "sound",
+      "file": "Globos.mp3",
+      "enc": "assets/Globos.mp3.enc",
+      "sha256": "b1df3282f89b68ecb7c6eeda9aad4998470f94d46d8f24796a07a4e1d9790b71",
+      "size": 62761
+    },
+    {
+      "id": "good-job",
+      "name": "Good job",
+      "kind": "lottie",
+      "file": "Good job.json",
+      "enc": "assets/Good job.json.enc",
+      "sha256": "784cdfeafef10d3f3b07a3ea8e12efcdb31c67d8edf0ee7f2b7c793afb84569b",
+      "size": 126444,
+      "sound": "Good job.mp3"
+    },
+    {
+      "id": "good-job",
+      "name": "Good job",
+      "kind": "sound",
+      "file": "Good job.mp3",
+      "enc": "assets/Good job.mp3.enc",
+      "sha256": "9f832595dc97d3d9b0ed3a87b9b655286a691eb6a9e4dffc361803e482544350",
+      "size": 51433
     },
     {
       "id": "good-job",
@@ -230,6 +686,25 @@
       "preview": "Good Job.preview.webp",
       "previewEnc": "assets/Good Job.preview.webp.enc",
       "previewSha256": "399186e6987e4d3a2fedcc1e6f7553f0f66e097da0c4f9441ceacad1a9370bb5"
+    },
+    {
+      "id": "gorro-de-fiesta",
+      "name": "Gorro de fiesta",
+      "kind": "lottie",
+      "file": "Gorro de fiesta.json",
+      "enc": "assets/Gorro de fiesta.json.enc",
+      "sha256": "7bfbf103f3e2df6a1db3c0cef05f2db49c684c681aa05429fe2d4ce73cb14923",
+      "size": 113570,
+      "sound": "Gorro de fiesta.mp3"
+    },
+    {
+      "id": "gorro-de-fiesta",
+      "name": "Gorro de fiesta",
+      "kind": "sound",
+      "file": "Gorro de fiesta.mp3",
+      "enc": "assets/Gorro de fiesta.mp3.enc",
+      "sha256": "d340fa694b7833f526d172b81db34159ce62edd296905997768b5fc7fa08699d",
+      "size": 83161
     },
     {
       "id": "green-screen-anime-powers-video-effects-hd-pack-video-effects-green-screen",
@@ -277,6 +752,25 @@
       "previewSha256": "1689fc17e96dc539eb24dcb6723ce082c6f152baac840ddbbcb2a04d9a234edd"
     },
     {
+      "id": "incorrecto",
+      "name": "Incorrecto",
+      "kind": "lottie",
+      "file": "Incorrecto.json",
+      "enc": "assets/Incorrecto.json.enc",
+      "sha256": "dedb4f71137b73847531aa84075c4fe64c9662eb076d443e7eefba450dfd644a",
+      "size": 37931,
+      "sound": "Incorrecto.mp3"
+    },
+    {
+      "id": "incorrecto",
+      "name": "Incorrecto",
+      "kind": "sound",
+      "file": "Incorrecto.mp3",
+      "enc": "assets/Incorrecto.mp3.enc",
+      "sha256": "aa618f9154dfff74895639605981fc9f88e17778e798a376c4cfa7620190f698",
+      "size": 46297
+    },
+    {
       "id": "intensive-clapping-50-people",
       "name": "Intensive Clapping 50 People",
       "kind": "sound",
@@ -304,6 +798,63 @@
       "size": 2704299
     },
     {
+      "id": "lluvia-de-confeti",
+      "name": "Lluvia de confeti",
+      "kind": "lottie",
+      "file": "Lluvia de confeti.json",
+      "enc": "assets/Lluvia de confeti.json.enc",
+      "sha256": "2d7bfbe1e3abfba64f308181793c439097a65ba20c9f831a17fe7401bc2e9021",
+      "size": 575753,
+      "sound": "Lluvia de confeti.mp3"
+    },
+    {
+      "id": "lluvia-de-confeti",
+      "name": "Lluvia de confeti",
+      "kind": "sound",
+      "file": "Lluvia de confeti.mp3",
+      "enc": "assets/Lluvia de confeti.mp3.enc",
+      "sha256": "4b2520c56c5fbd1f63cc241a6fb6fa4a8cb7332b43eb2249ee7d78b3b1ec48e3",
+      "size": 93097
+    },
+    {
+      "id": "lluvia-de-estrellas",
+      "name": "Lluvia de estrellas",
+      "kind": "lottie",
+      "file": "Lluvia de estrellas.json",
+      "enc": "assets/Lluvia de estrellas.json.enc",
+      "sha256": "c95936ef4c9c0f5cd269e6685e410e84e84cc003170e1a23f6ce97c833e7b7fc",
+      "size": 259950,
+      "sound": "Lluvia de estrellas.mp3"
+    },
+    {
+      "id": "lluvia-de-estrellas",
+      "name": "Lluvia de estrellas",
+      "kind": "sound",
+      "file": "Lluvia de estrellas.mp3",
+      "enc": "assets/Lluvia de estrellas.mp3.enc",
+      "sha256": "a598b6f0108c318da815a8e97c91b448fa2f95a7147ec6a28770fc1e98e2083b",
+      "size": 101497
+    },
+    {
+      "id": "medalla",
+      "name": "Medalla",
+      "kind": "lottie",
+      "file": "Medalla.json",
+      "enc": "assets/Medalla.json.enc",
+      "sha256": "448615bb8d55f30f25aef18cd8b0d7033eb1dd4cb120c48d0f8d1e7b20ebbd96",
+      "size": 135343,
+      "sound": "Medalla.mp3"
+    },
+    {
+      "id": "medalla",
+      "name": "Medalla",
+      "kind": "sound",
+      "file": "Medalla.mp3",
+      "enc": "assets/Medalla.mp3.enc",
+      "sha256": "5d4902366ea91e71642d253421fe2bb0e37875bd0b27f93e0d7bbc266d18e8a3",
+      "size": 90985
+    },
+    {
       "id": "money",
       "name": "Money",
       "kind": "lottie",
@@ -323,6 +874,82 @@
       "size": 110486
     },
     {
+      "id": "nivel-subido",
+      "name": "Nivel subido",
+      "kind": "lottie",
+      "file": "Nivel subido.json",
+      "enc": "assets/Nivel subido.json.enc",
+      "sha256": "f39156084c0d6bd18d941b9149981b90f8d032469a0451e3479db7623a7b5816",
+      "size": 63759,
+      "sound": "Nivel subido.mp3"
+    },
+    {
+      "id": "nivel-subido",
+      "name": "Nivel subido",
+      "kind": "sound",
+      "file": "Nivel subido.mp3",
+      "enc": "assets/Nivel subido.mp3.enc",
+      "sha256": "5008abfa42bdd2ea865629faa61633129ee72f5a077824da8411df6e09086988",
+      "size": 80041
+    },
+    {
+      "id": "pensando",
+      "name": "Pensando",
+      "kind": "lottie",
+      "file": "Pensando.json",
+      "enc": "assets/Pensando.json.enc",
+      "sha256": "b99b73497fb00d80a5954e1ee2203e37841a6209b9b4b57fb3606e71bc59e7de",
+      "size": 24543,
+      "sound": "Pensando.mp3"
+    },
+    {
+      "id": "pensando",
+      "name": "Pensando",
+      "kind": "sound",
+      "file": "Pensando.mp3",
+      "enc": "assets/Pensando.mp3.enc",
+      "sha256": "b24923b1c67d43ecd023f85dd9293d405e8100f7d0850c339e1e6fbfafecd7ed",
+      "size": 41833
+    },
+    {
+      "id": "podio",
+      "name": "Podio",
+      "kind": "lottie",
+      "file": "Podio.json",
+      "enc": "assets/Podio.json.enc",
+      "sha256": "cc025ab723df5928ef5a5378c46790de7613f499ca41c8458f6aea246e17fdf7",
+      "size": 121429,
+      "sound": "Podio.mp3"
+    },
+    {
+      "id": "podio",
+      "name": "Podio",
+      "kind": "sound",
+      "file": "Podio.mp3",
+      "enc": "assets/Podio.mp3.enc",
+      "sha256": "c8b783f4e86a78bc3469f64abf4c99b43f014a62c51db85bf8da71622be36fa7",
+      "size": 90409
+    },
+    {
+      "id": "pulgar-arriba",
+      "name": "Pulgar arriba",
+      "kind": "lottie",
+      "file": "Pulgar arriba.json",
+      "enc": "assets/Pulgar arriba.json.enc",
+      "sha256": "474595b3c5aa519477fa0cbbebca323e33727e42633bb54b582bcfdb6e71d6d9",
+      "size": 42114,
+      "sound": "Pulgar arriba.mp3"
+    },
+    {
+      "id": "pulgar-arriba",
+      "name": "Pulgar arriba",
+      "kind": "sound",
+      "file": "Pulgar arriba.mp3",
+      "enc": "assets/Pulgar arriba.mp3.enc",
+      "sha256": "6422a8316ce5258c084c738b63c34eb0a96d2a3d7baceaf97c447b0e230ef58e",
+      "size": 52393
+    },
+    {
       "id": "pulsating-fury-instrumental",
       "name": "Pulsating Fury Instrumental",
       "kind": "sound",
@@ -330,6 +957,25 @@
       "enc": "assets/Pulsating Fury Instrumental.mp3.enc",
       "sha256": "ecf6fc7573ace6bdb8228be9ac1be5e33369c29856e64be0bc79487aefa5a7bb",
       "size": 3902930
+    },
+    {
+      "id": "racha",
+      "name": "Racha",
+      "kind": "lottie",
+      "file": "Racha.json",
+      "enc": "assets/Racha.json.enc",
+      "sha256": "5866a15e771703e191dc779561539263d0be6c941d2d01cba03832a22b0bd4b0",
+      "size": 67529,
+      "sound": "Racha.mp3"
+    },
+    {
+      "id": "racha",
+      "name": "Racha",
+      "kind": "sound",
+      "file": "Racha.mp3",
+      "enc": "assets/Racha.mp3.enc",
+      "sha256": "1399a910bb3f65779cd7d5eadc3d88f2aac405186033687889c2ebdf3a9e1452",
+      "size": 54937
     },
     {
       "id": "radio-impact-crescendo-burst-dark",
@@ -413,6 +1059,25 @@
       "size": 43055
     },
     {
+      "id": "tambor",
+      "name": "Tambor",
+      "kind": "lottie",
+      "file": "Tambor.json",
+      "enc": "assets/Tambor.json.enc",
+      "sha256": "8a3abaa0a32caed9c5824abff255a28e0c20d6af37adb374fe2d4d76fb323964",
+      "size": 106118,
+      "sound": "Tambor.mp3"
+    },
+    {
+      "id": "tambor",
+      "name": "Tambor",
+      "kind": "sound",
+      "file": "Tambor.mp3",
+      "enc": "assets/Tambor.mp3.enc",
+      "sha256": "be8e45ddf1c672be1864093a34c751901523f11379b26cc15631fff046d70cf0",
+      "size": 101545
+    },
+    {
       "id": "thumbs-up",
       "name": "Thumbs up",
       "kind": "video",
@@ -423,6 +1088,44 @@
       "preview": "Thumbs up.preview.webp",
       "previewEnc": "assets/Thumbs up.preview.webp.enc",
       "previewSha256": "b0eb4c3451694f3497b6901a5ce1a623889901e5b3f073c9f2b735675d4d9806"
+    },
+    {
+      "id": "trofeo",
+      "name": "Trofeo",
+      "kind": "lottie",
+      "file": "Trofeo.json",
+      "enc": "assets/Trofeo.json.enc",
+      "sha256": "9f387bce5e672b967b88c8f2076173e5e63e81b61f738cbac3696a468c333495",
+      "size": 98971,
+      "sound": "Trofeo.mp3"
+    },
+    {
+      "id": "trofeo",
+      "name": "Trofeo",
+      "kind": "sound",
+      "file": "Trofeo.mp3",
+      "enc": "assets/Trofeo.mp3.enc",
+      "sha256": "bef163b457e50de244b5e82b6baeefc1ea004727cee6b99a0abbaec36a727617",
+      "size": 143929
+    },
+    {
+      "id": "up",
+      "name": "Up",
+      "kind": "lottie",
+      "file": "Up.json",
+      "enc": "assets/Up.json.enc",
+      "sha256": "df6dd4c032efebd280e1b9cc3ff71e787fdbbd529672d461004611e9f0c80b6c",
+      "size": 89608,
+      "sound": "Up.mp3"
+    },
+    {
+      "id": "up",
+      "name": "Up",
+      "kind": "sound",
+      "file": "Up.mp3",
+      "enc": "assets/Up.mp3.enc",
+      "sha256": "736ab5ce6dad88e6b0ea7abaaf286cfeb5ce4a8bfe2aaa9973e38d7d550e7341",
+      "size": 37609
     },
     {
       "id": "we-intro",
@@ -444,6 +1147,25 @@
       "enc": "assets/we will rock you.mp3.enc",
       "sha256": "46948f5aa793c17f34ccff9baeb6b0f80fc998d7f5ec51a50617dd9bbc0c092f",
       "size": 1131426
+    },
+    {
+      "id": "wow",
+      "name": "Wow",
+      "kind": "lottie",
+      "file": "Wow.json",
+      "enc": "assets/Wow.json.enc",
+      "sha256": "5571610fd0601a99b9cc90e4dbd2f420ce77e6c2644320b4025d1721782205aa",
+      "size": 363759,
+      "sound": "Wow.mp3"
+    },
+    {
+      "id": "wow",
+      "name": "Wow",
+      "kind": "sound",
+      "file": "Wow.mp3",
+      "enc": "assets/Wow.mp3.enc",
+      "sha256": "1f8415fe84cd041331ded44f9954f394902805078ca12dedece189217e7f51e0",
+      "size": 49897
     },
     {
       "id": "you-are-so-fast",
@@ -472,6 +1194,6 @@
   ],
   "board": {
     "file": "board.json",
-    "sha256": "a0c7680c31bf52c9b04e4b049b0fea960a3b8389ce2c0c7cbb02898d74c38527"
+    "sha256": "aa5589b2865dade288fbc0023b0f2acc7210c7d423741e2ec06ac6be47f7028a"
   }
 }
