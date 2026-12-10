@@ -1,0 +1,515 @@
+{
+  "version": 1,
+  "name": "Working English — Efectos",
+  "grid": {
+    "cols": 8,
+    "rows": 4
+  },
+  "pages": [
+    {
+      "id": "ca02afdf-acb7-484f-98a8-87afe371c4a7",
+      "name": "Página 1",
+      "buttons": [
+        {
+          "id": "b5c96018-5452-4240-83e8-119e5df7bbc9",
+          "label": "Intro Working English",
+          "color": "#8b5cf6",
+          "loop": false,
+          "soundMode": "both",
+          "video": "we-intro.mp4",
+          "locked": true
+        },
+        {
+          "id": "cba59b20-5777-42c0-b36c-9f3366954d07",
+          "label": "Money",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "lottie": "Money.json",
+          "sound": "dinero.mp3",
+          "fitToSound": true
+        },
+        {
+          "id": "876f28d0-7284-4606-931a-726cdc94ac8d",
+          "label": "Aplausos",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "Aplausos.webm",
+          "fit": "cover"
+        },
+        {
+          "id": "bd82dea0-7d13-4104-9801-6a7ac0e90f40",
+          "label": "Bomba de tiempo",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "Bomba de tiempo.webm"
+        },
+        {
+          "id": "7f07e9e0-7ac5-4e04-b3b4-441165f7de4e",
+          "label": "Intro 2",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Cartoon Organ March Ascend.mp3"
+        },
+        {
+          "id": "ac834e21-eaf6-45bb-9ffc-0c5c216eb437",
+          "label": "Intro 1",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Big Cartoon Tremolo Jump.mp3"
+        },
+        {
+          "id": "5da3924a-8d61-4277-9823-317d09f8e2ae",
+          "label": "Ahuu",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Cartoon Voice Male Goofy Wah Hoo Goofy.mp3"
+        },
+        {
+          "id": "4354285e-1d17-4a05-b1e7-0a882434de79",
+          "label": "Inspiradora 1",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Road To The Adventure (Instrumental).mp3",
+          "volume": 0.18
+        },
+        {
+          "id": "c49ad6e8-792a-4269-b00c-a802529c030f",
+          "label": "Bye Bye",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "Bye Bye.webm"
+        },
+        {
+          "id": "537d1086-0f75-4fc1-b607-2f6b89459461",
+          "label": "Good Job",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "Good Job.webm"
+        },
+        {
+          "id": "2a2c00a5-ace4-432a-b669-8f01b5d5c234",
+          "label": "Green Screen Anime Powers Video Effects (HD) Pack _ Video Effects Green Screen",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "Green Screen Anime Powers Video Effects (HD) Pack _ Video Effects Green Screen.webm"
+        },
+        {
+          "id": "1c0848cc-1958-4b79-b012-ac4a2816f2a5",
+          "label": "Hi 5",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "Hi 5.webm"
+        },
+        {
+          "id": "b7782847-cb6e-4543-9e96-c80e229d291d",
+          "label": "respuesta incorrecta",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "error.mp3"
+        },
+        {
+          "id": "ac32353b-3d3a-4471-848a-a8e64f8122d4",
+          "label": "ambiente 1",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Reggae Is The Answer (Instrumental).mp3"
+        },
+        {
+          "id": "610fac6f-a535-4f97-875c-fa85c89e4efc",
+          "label": "Aplausos",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Intensive Clapping - 50 People.mp3"
+        },
+        {
+          "id": "df393962-ae5e-4383-b98a-c58787a0ad48",
+          "label": "Inspirador 2",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Epic Hybrid Cinematic Dubstep.mp3",
+          "volume": 0.21
+        },
+        {
+          "id": "64b85862-dacc-41fe-8e6c-d95992841ba6",
+          "label": "you win green screen_1",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "you win green screen_1.webm"
+        },
+        {
+          "id": "20997d41-5b5e-453f-af37-95eb69ef3482",
+          "label": "you are so fast",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "you are so fast.webm"
+        },
+        {
+          "id": "a7dd8478-278e-42d1-9d01-84aa69525472",
+          "label": "Thumbs up",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "Thumbs up.webm"
+        },
+        {
+          "id": "49470e49-a750-4b8d-8b6d-00195d76597d",
+          "label": "Hola confeti",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "video": "Hola confeti.webm"
+        },
+        {
+          "id": "116e809e-5428-4c5d-bf07-ada25a38839a",
+          "label": "comedia",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Comedy Background Detective Cartoon.mp3"
+        },
+        {
+          "id": "60a96db2-74f8-47e3-b1db-eb37fd84abf7",
+          "label": "Ambiente 2",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Running Through Uptown (No Vocals or Adlibs).mp3"
+        },
+        {
+          "id": "224be9c2-a8b6-4177-b5d9-f3ae2ff841b6",
+          "label": "pop",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Cartoon Pop Up 2.mp3"
+        },
+        {
+          "id": "a1fb3481-0dad-4db1-aa70-debf4f086024",
+          "label": "Arpa mágica",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Mysterious Harp And Gong Spells.mp3"
+        },
+        {
+          "id": "ff10dc18-f199-499c-9b08-544286eafa72",
+          "label": "drums",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Drums, burlesque 2.mp3"
+        },
+        {
+          "id": "233ecdc9-9afe-4c5a-88d9-c95d20abc064",
+          "label": "gillo",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "City Night Crickets Cars.mp3"
+        },
+        {
+          "id": "61deaed1-4de4-482a-8e6c-916c87d2baea",
+          "label": "gool",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "sonido_de_gool.mp3"
+        },
+        {
+          "id": "bfb62fc3-c8e9-4c89-9e6a-3c6a6c4f28a9",
+          "label": "Suspenso 3",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Dark Ambient Suspense Tension.mp3"
+        },
+        {
+          "id": "79f7ab91-4deb-4315-b114-b777694fe78d",
+          "label": "Suspenso 2",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Cinematic Dramatic Documentary Action Suspense.mp3"
+        },
+        {
+          "id": "6f975cd5-2d00-4cb4-b203-9d5c04a28f4a",
+          "label": "Suspenso",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Disturbing Events (Looping).mp3"
+        },
+        {
+          "id": "a7d6d26c-2e2d-45ef-b898-74a261636421",
+          "label": "Rock 1",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Road Rock [Instrumental].mp3",
+          "volume": 1
+        },
+        {
+          "id": "23317049-33aa-44f1-be34-85fe13094ff9",
+          "label": "Impacto",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Radio Impact Crescendo Burst Dark.mp3"
+        }
+      ]
+    },
+    {
+      "id": "712d83ee-293a-465e-b431-456fd35eeeed",
+      "name": "Página 2",
+      "buttons": [
+        {
+          "id": "dd5b0785-db69-45e8-a2d9-d602d09aa7af",
+          "label": "aplausos",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Intensive Clapping - 50 People.mp3"
+        },
+        {
+          "id": "b69d93af-7b7b-446d-b47c-81b8af87ea48",
+          "label": "tic tac",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Clock Ticking Tick Tock.mp3"
+        },
+        {
+          "id": "baac2f81-eb3f-4b1b-abaa-0a5bdfeb48b7",
+          "label": "ronquido",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Cartoon Whistling Snoring - Looping.mp3"
+        },
+        {
+          "id": "5eb7d57e-3fb6-4e27-9f2c-39e1bcb762bb",
+          "label": "comedia",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "error.mp3"
+        },
+        {
+          "id": "09aa7c37-21d2-4f6c-82f6-afcc795c3254",
+          "label": "Play / Pausa",
+          "color": "#ff9705",
+          "loop": false,
+          "soundMode": "both",
+          "action": "media-playpause"
+        },
+        {
+          "id": "4de00865-7fc4-4d1d-9e9e-0a0984a628c7",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "0f5b4792-74f5-486c-9c35-280a8255df69",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "0a72e273-d54d-4f90-8e78-cc480c22b1c7",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "a727ee96-5d78-4cd8-9084-60dd76d24d3c",
+          "label": "rock",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both",
+          "sound": "Pulsating Fury Instrumental.mp3"
+        },
+        {
+          "id": "9a685141-3ce3-4baf-a562-84b8a7aa1ede",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "100cacef-4d61-4e7c-9e53-501b620700c4",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "7ca8a5cd-48eb-43af-8c0f-f716c5899c79",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "6f08eb95-3c15-4a29-b88b-0db8021ce93a",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "77d96d10-3642-44f2-8a04-9f1237bb0d21",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "6fd05181-aa3b-416c-9fc1-895f4681ada7",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "c8dc4571-cf52-4b58-8a1f-400cb65079bf",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "bfa85628-897d-4b7c-81f4-a8d20abaca29",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "89c47798-63e0-4398-a30f-8c0bb7a6414d",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "270bf241-5d23-43f3-98f2-17d4a037844a",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "4fc4a085-5af8-4792-8e46-f590489a46db",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "9de44aab-f221-42ef-b8ff-d1fc64c26e5b",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "bb94bdc7-77c7-49e6-9634-cf39157b342a",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "8914a676-5fc6-49d1-ba70-2b2efbb8fb90",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "81e62e71-75a7-49c1-a6c3-a87316dc8de0",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "27248dbc-8ffe-414c-8a0a-f90361394104",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "c210e165-39d8-4bef-b642-b58f2c07a81c",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "fcaa4b70-59ac-4259-aeb1-b35d26afd7d6",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "751ebeae-f9eb-47be-a810-85ab554f1599",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "540fd127-706a-460a-b8a7-30ac9b012a76",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "25db1e0f-21df-44ad-b45a-810c75088f7d",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "41a97b6c-866d-4674-99ae-2dcca89d610c",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        },
+        {
+          "id": "a7b1fa0d-8e6f-4a6b-9823-e30711300dbf",
+          "label": "",
+          "color": "#171b22",
+          "loop": false,
+          "soundMode": "both"
+        }
+      ]
+    }
+  ]
+}

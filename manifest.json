@@ -1,7 +1,7 @@
 {
-  "version": 4,
+  "version": 5,
   "asset_key_id": "k1",
-  "generated_at": "2026-07-17T01:54:46.187Z",
+  "generated_at": "2026-12-10T03:06:55.240Z",
   "assets": [
     {
       "id": "aplausos",
@@ -404,6 +404,15 @@
       "size": 4086741
     },
     {
+      "id": "sonido-de-gool",
+      "name": "sonido de gool",
+      "kind": "sound",
+      "file": "sonido_de_gool.mp3",
+      "enc": "assets/sonido_de_gool.mp3.enc",
+      "sha256": "f60eae122cb3aae27ecd36b5cd76b0a74bec34914740723316a44a513fd8c7fb",
+      "size": 43055
+    },
+    {
       "id": "thumbs-up",
       "name": "Thumbs up",
       "kind": "video",
@@ -460,5 +469,9 @@
       "previewEnc": "assets/you win green screen_1.preview.webp.enc",
       "previewSha256": "1e9b7c7eae2de830f039ec111d52c717669e1c1e486cd304d345ed0d1cd028d1"
     }
-  ]
+  ],
+  "board": {
+    "file": "board.json",
+    "sha256": "a0c7680c31bf52c9b04e4b049b0fea960a3b8389ce2c0c7cbb02898d74c38527"
+  }
 }
