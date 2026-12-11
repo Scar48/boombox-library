@@ -1,7 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "asset_key_id": "k1",
-  "generated_at": "2026-12-10T18:36:08.670Z",
+  "generated_at": "2026-12-11T02:38:01.257Z",
   "assets": [
     {
       "id": "3-2-1-go",
@@ -512,8 +512,8 @@
       "kind": "sound",
       "file": "Emoji risa.mp3",
       "enc": "assets/Emoji risa.mp3.enc",
-      "sha256": "270b7d0a15649ac048e682061eecb7fc0f39210a60cb51ec8dbaba26712fa562",
-      "size": 49873
+      "sha256": "59d7d69b1c0868ed67c70ad9bf2e47d8fdfc12df7ea3a6ec811be13143fc44b9",
+      "size": 52681
     },
     {
       "id": "emoji-triste",
@@ -1194,6 +1194,6 @@
   ],
   "board": {
     "file": "board.json",
-    "sha256": "aa5589b2865dade288fbc0023b0f2acc7210c7d423741e2ec06ac6be47f7028a"
+    "sha256": "bb44b91385a8af7858fd1714462520dc8f570ea7dc443e5af825a4f413f3a5ec"
   }
 }

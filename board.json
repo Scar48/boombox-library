@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "name": "Working English — Efectos",
   "grid": {
     "cols": 8,
@@ -516,7 +516,7 @@
       "name": "Logros",
       "buttons": [
         {
-          "id": "edd202ab-c90a-42d1-bed5-54020fc1f24a",
+          "id": "980fb9bc-a7d5-494c-92d5-224ea91b726c",
           "label": "Correcto",
           "color": "#171b22",
           "loop": false,
@@ -526,7 +526,7 @@
           "fitToSound": true
         },
         {
-          "id": "1eab8473-441b-4fbe-a3bc-bd524ddeae29",
+          "id": "adeacb14-818d-40b8-ba6c-04081cdb058f",
           "label": "Incorrecto",
           "color": "#171b22",
           "loop": false,
@@ -536,7 +536,7 @@
           "fitToSound": true
         },
         {
-          "id": "725d1e2e-00dd-44f6-be91-1a2134a1577d",
+          "id": "f931e593-9e91-439e-81fa-f1ce8d97f881",
           "label": "Pulgar arriba",
           "color": "#171b22",
           "loop": false,
@@ -546,7 +546,7 @@
           "fitToSound": true
         },
         {
-          "id": "37e1fa20-10d1-4da8-8d99-126d9d8bfeae",
+          "id": "f3c2a7b2-2fcf-4fa2-a909-0c62e555b101",
           "label": "Good job",
           "color": "#171b22",
           "loop": false,
@@ -556,7 +556,7 @@
           "fitToSound": true
         },
         {
-          "id": "9c56548b-81eb-4326-aa4e-58733c37a7e6",
+          "id": "d20cd286-1f9d-44ca-86c9-d7aa916f27e9",
           "label": "Wow",
           "color": "#171b22",
           "loop": false,
@@ -566,7 +566,7 @@
           "fitToSound": true
         },
         {
-          "id": "00b63d34-9e49-4d43-8063-2dd0d2324481",
+          "id": "421d6748-185f-4186-b7df-e7045b0f9f1f",
           "label": "Up",
           "color": "#171b22",
           "loop": false,
@@ -576,7 +576,7 @@
           "fitToSound": true
         },
         {
-          "id": "6543bd67-7db2-4755-a04e-7913e820dc28",
+          "id": "d0e4356d-9a81-40aa-a736-745213b52541",
           "label": "Nivel subido",
           "color": "#171b22",
           "loop": false,
@@ -586,7 +586,7 @@
           "fitToSound": true
         },
         {
-          "id": "8b8171be-bee5-43a8-a174-d4d0c976dc48",
+          "id": "92507007-107f-4c51-92e8-3f72ad81ab02",
           "label": "Desbloqueado",
           "color": "#171b22",
           "loop": false,
@@ -596,7 +596,7 @@
           "fitToSound": true
         },
         {
-          "id": "451347a6-4f8f-4452-b766-6dd4c677f1e1",
+          "id": "75cff441-1094-4ecf-ac01-567e00461290",
           "label": "3 estrellas",
           "color": "#171b22",
           "loop": false,
@@ -606,7 +606,7 @@
           "fitToSound": true
         },
         {
-          "id": "42c3de32-ab3c-474f-abd0-6c0028ec0ce6",
+          "id": "e03dea90-7224-4b7e-892a-761efec31523",
           "label": "Trofeo",
           "color": "#171b22",
           "loop": false,
@@ -616,7 +616,7 @@
           "fitToSound": true
         },
         {
-          "id": "9148831e-5ec4-4d79-a8e0-39d6b825fab9",
+          "id": "b6d47f9f-3cbb-4e58-83d7-8f617cdde043",
           "label": "Copa",
           "color": "#171b22",
           "loop": false,
@@ -626,7 +626,7 @@
           "fitToSound": true
         },
         {
-          "id": "b849a5b9-2636-4a6c-a341-34ef3061dcf4",
+          "id": "2254c8a2-9f51-4909-8059-d2bb5166a0cb",
           "label": "Medalla",
           "color": "#171b22",
           "loop": false,
@@ -636,7 +636,7 @@
           "fitToSound": true
         },
         {
-          "id": "155286fb-31f3-4d14-a4f6-68b84ec96a05",
+          "id": "70104b31-b702-4385-a2a2-b05684cdf265",
           "label": "Podio",
           "color": "#171b22",
           "loop": false,
@@ -646,7 +646,7 @@
           "fitToSound": true
         },
         {
-          "id": "2e0c7698-f422-44ee-be77-b5141ca61a8d",
+          "id": "436104d9-4938-4c04-854a-089355a28ad6",
           "label": "Campeon",
           "color": "#171b22",
           "loop": false,
@@ -656,7 +656,7 @@
           "fitToSound": true
         },
         {
-          "id": "8143e9f8-9edd-466a-a50a-6ca326f159c1",
+          "id": "2f16b4e8-1b85-4074-a3e4-e9487752f233",
           "label": "Corona",
           "color": "#171b22",
           "loop": false,
@@ -666,7 +666,7 @@
           "fitToSound": true
         },
         {
-          "id": "1343e4ac-c400-49e6-958a-8e3fd05b501d",
+          "id": "f79b54fd-fdd6-40e9-8dbd-39cfc4fb26bc",
           "label": "Diana",
           "color": "#171b22",
           "loop": false,
@@ -676,7 +676,7 @@
           "fitToSound": true
         },
         {
-          "id": "be9aaca3-000c-4402-8df1-6f0f3198adfb",
+          "id": "f1992707-ddb4-4f71-bb2d-aa54e45e43eb",
           "label": "Racha",
           "color": "#171b22",
           "loop": false,
@@ -686,7 +686,7 @@
           "fitToSound": true
         },
         {
-          "id": "d48fd633-e922-46f5-9582-cef73c4c02d0",
+          "id": "26077840-0bc2-462d-acf7-b2942c34e5fd",
           "label": "Cronometro",
           "color": "#171b22",
           "loop": false,
@@ -696,7 +696,7 @@
           "fitToSound": true
         },
         {
-          "id": "e3fd859d-4ab6-4893-bff1-11dec825330e",
+          "id": "eb5ccf5a-4c37-4376-9766-9a2596d04f53",
           "label": "3 2 1 GO",
           "color": "#171b22",
           "loop": false,
@@ -706,91 +706,91 @@
           "fitToSound": true
         },
         {
-          "id": "538b1a89-10b2-4d8d-b5ac-265ae688ff12",
+          "id": "9fd4cd18-9acb-429e-a2a8-5c81f9d54cb5",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "56c0cc1a-a3fe-46da-b42f-7ed32979db7f",
+          "id": "8a3774cd-6937-4b89-bbb5-d88a2871bd84",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "6fd78df8-4ed2-4922-a246-1b0d1e16b15a",
+          "id": "c9f77872-753b-4b9d-99b5-93dd8cccd58d",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "7c908fa2-ad11-4e7f-a844-3f5610429ae7",
+          "id": "a95c65fa-c15e-47c4-86e1-1377fae91800",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "e02400d6-7a35-44da-bcaf-7650e08ea58b",
+          "id": "06ab7bfd-7b5a-46eb-a1a7-8630c7e5f8ee",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "3b64212e-cd2f-4b88-ba34-aedd127f1dcb",
+          "id": "5eb69ee6-a27d-4f2f-afc9-790defe7f4c6",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "51df8292-1241-45eb-ba2c-689cc8af1f10",
+          "id": "b3691e58-c46c-4f8c-987a-70cdfb0fbaf2",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "3a5f8960-c460-4d0f-b677-b335afe9ddc1",
+          "id": "76853d5a-57c3-4927-b687-79de4ef1c868",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "6f52b78a-05d6-4106-ad99-3a7963d0066e",
+          "id": "c4aecdba-5c6d-49fc-93bd-2372231cddf4",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "d97130ac-10cf-4f8c-bcd7-5e3445d4fe80",
+          "id": "19e7e820-c9b4-4abb-b895-fab176e3c4ea",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "8fd96366-ed5e-431f-a0d5-618e0e351e03",
+          "id": "b49b1f88-bb04-4e46-9b51-f8743eabb7f4",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "3d5db3a2-abb7-482f-8d36-b775af68d70b",
+          "id": "dc94e806-5260-49d4-80b0-3e474e11b04a",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "096c92f3-4cd4-47ad-8df6-a7629383e9fa",
+          "id": "c9ac09d1-f6a7-490c-9ed7-9d3405535c5e",
           "label": "",
           "color": "#171b22",
           "loop": false,
@@ -803,7 +803,7 @@
       "name": "Fiesta y emociones",
       "buttons": [
         {
-          "id": "55f49cc0-cc9d-4b5d-9f17-11f60580c648",
+          "id": "9b1e0656-fd42-418d-a73e-6dafa232637f",
           "label": "Aplausos",
           "color": "#171b22",
           "loop": false,
@@ -813,7 +813,7 @@
           "fitToSound": true
         },
         {
-          "id": "5668b765-9e6c-4cf2-bbe3-64ae09bee34b",
+          "id": "8c1a5be7-5576-4fa5-af7e-14595b64b143",
           "label": "Confeti",
           "color": "#171b22",
           "loop": false,
@@ -823,7 +823,7 @@
           "fitToSound": true
         },
         {
-          "id": "85ca573c-2f10-404f-94ca-b7f54cd35a6b",
+          "id": "0982f111-1acc-4c8a-a647-56e6672648d1",
           "label": "Cañon de confeti",
           "color": "#171b22",
           "loop": false,
@@ -833,7 +833,7 @@
           "fitToSound": true
         },
         {
-          "id": "86855e7c-d5f5-46e1-8e88-c88ad7968151",
+          "id": "472eab9a-6ba7-4ce0-b5bb-6b16c34277d3",
           "label": "Lluvia de confeti",
           "color": "#171b22",
           "loop": false,
@@ -843,7 +843,7 @@
           "fitToSound": true
         },
         {
-          "id": "d95c95ef-7dbc-46a9-bc45-02dad840c1c0",
+          "id": "e08d8d45-347e-4733-814e-90ddca8e112e",
           "label": "Fuegos artificiales",
           "color": "#171b22",
           "loop": false,
@@ -853,7 +853,7 @@
           "fitToSound": true
         },
         {
-          "id": "7c19e14b-4570-4324-84f8-9cd627c287e3",
+          "id": "8268ff7c-0e13-4f11-9bb7-08a5516fbb35",
           "label": "Globos",
           "color": "#171b22",
           "loop": false,
@@ -863,7 +863,7 @@
           "fitToSound": true
         },
         {
-          "id": "d7bfa223-544d-43a0-80d6-c4e9e49985a0",
+          "id": "6f1ed9d8-de99-4097-be73-24dce4a72006",
           "label": "Globo pop",
           "color": "#171b22",
           "loop": false,
@@ -873,7 +873,7 @@
           "fitToSound": true
         },
         {
-          "id": "40a68e32-743c-47b2-a2f4-8d6d60a5f0bd",
+          "id": "e711e2bc-f539-431e-b185-b39bafba8924",
           "label": "Gorro de fiesta",
           "color": "#171b22",
           "loop": false,
@@ -883,7 +883,7 @@
           "fitToSound": true
         },
         {
-          "id": "a099623c-ea90-4cfd-845f-7799e354deb1",
+          "id": "d40615bf-3f52-4884-963e-58c38ea8ba91",
           "label": "Estrella",
           "color": "#171b22",
           "loop": false,
@@ -893,7 +893,7 @@
           "fitToSound": true
         },
         {
-          "id": "0f6d3eda-6575-4073-8ebf-7556e7ad3a4a",
+          "id": "0dc46472-4901-4c09-8213-cbe9cd1b8ea9",
           "label": "Estrella fugaz",
           "color": "#171b22",
           "loop": false,
@@ -903,7 +903,7 @@
           "fitToSound": true
         },
         {
-          "id": "10c1d7e1-63f0-48d1-9672-3acdf2111683",
+          "id": "f5d63964-60e1-4e7e-ab65-00e6382e1013",
           "label": "Lluvia de estrellas",
           "color": "#171b22",
           "loop": false,
@@ -913,7 +913,7 @@
           "fitToSound": true
         },
         {
-          "id": "9ecb9d0f-266a-4070-985a-3a29127e7ad1",
+          "id": "41c134f8-70fd-4343-b89f-86ab6d01f660",
           "label": "Emoji estrellas",
           "color": "#171b22",
           "loop": false,
@@ -923,7 +923,7 @@
           "fitToSound": true
         },
         {
-          "id": "361d60b8-9bfa-42ac-83da-83a6a136e1db",
+          "id": "d03d7bff-5269-4332-8549-ac0e01fa8c63",
           "label": "Emoji feliz",
           "color": "#171b22",
           "loop": false,
@@ -933,7 +933,7 @@
           "fitToSound": true
         },
         {
-          "id": "f6ebeec8-606d-47f7-85fc-0a6162ef5b87",
+          "id": "3b885d49-9aaf-44f0-a71a-f964d5d03fcf",
           "label": "Emoji risa",
           "color": "#171b22",
           "loop": false,
@@ -943,7 +943,7 @@
           "fitToSound": true
         },
         {
-          "id": "dd39ea66-b0f0-4040-8ebb-344200430a4b",
+          "id": "5696758a-22c8-4f19-8d25-0e6c77cc099a",
           "label": "Emoji triste",
           "color": "#171b22",
           "loop": false,
@@ -953,7 +953,7 @@
           "fitToSound": true
         },
         {
-          "id": "d3aca09c-9071-4fdd-80ff-8e3c422c24dd",
+          "id": "38bb0c29-1235-466b-99c5-0eb633140281",
           "label": "Pensando",
           "color": "#171b22",
           "loop": false,
@@ -963,7 +963,7 @@
           "fitToSound": true
         },
         {
-          "id": "c007f42a-8ecb-460e-b137-2a9734c024d2",
+          "id": "2b8aebe3-9621-46f5-a598-2810d20b3e79",
           "label": "Cohete",
           "color": "#171b22",
           "loop": false,
@@ -973,7 +973,7 @@
           "fitToSound": true
         },
         {
-          "id": "ef2b3a88-462c-400b-99b1-fae1be6fb50d",
+          "id": "af8e5735-62a2-45d7-9434-1d1ea4bba1b6",
           "label": "Caja sorpresa",
           "color": "#171b22",
           "loop": false,
@@ -983,7 +983,7 @@
           "fitToSound": true
         },
         {
-          "id": "25047fbb-1663-4193-b759-7393e1a66797",
+          "id": "eee553dc-b0af-4296-bf93-b6b6e8ae40e6",
           "label": "Tambor",
           "color": "#171b22",
           "loop": false,
@@ -993,91 +993,91 @@
           "fitToSound": true
         },
         {
-          "id": "759ffbe1-35cf-4bb1-9d51-641455db58c6",
+          "id": "71e4c8ac-7a4a-4ab5-86f1-1ab227511a0d",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "10fc40f3-f893-4d04-8c87-54a193858de2",
+          "id": "9cbf94b4-ec1d-47eb-b933-4d5e8841dc27",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "43f6d846-d307-4502-8b18-51032d99cb05",
+          "id": "622899a8-e1a1-49c8-ad7c-f4da73186fad",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "4378db4f-91d3-4f33-8d12-8b4a5085253b",
+          "id": "c1e2e999-a1e1-4ccf-8f01-5d0af6884590",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "e0a35502-0a51-4194-a494-9cc2982c1f69",
+          "id": "72ec39f9-98cf-43a3-895f-f73328bc3f4d",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "e82a8e45-d76e-4396-a7ce-31a302573e7a",
+          "id": "fbf06d99-08c4-4cd2-b520-5417bec96bbe",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "4429d69d-9fbc-4abd-89f9-a41f4f4b9afb",
+          "id": "a757b99f-e2fe-41ec-86bf-35abb47a2f8f",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "567281e1-91f8-4d24-a091-451f8f8ba059",
+          "id": "e32d8077-4cb2-411b-81e1-2ea79ffdf394",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "cac7c374-d05d-4c98-8003-b973a5888103",
+          "id": "d3931f98-fd65-4b30-9405-ada7b4ccac1a",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "2d21151b-5ecb-4727-87d3-c84a1baeece5",
+          "id": "fccb4869-266d-465a-bcde-05a8c84c9d0d",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "7b0e43f2-86eb-4d32-915b-1594313e1fbe",
+          "id": "0f0ffed9-f9a6-451a-98b6-761d2b87493d",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "e198a710-d44b-4286-a8ea-5bf7decf74b6",
+          "id": "1aa324b0-58e7-4fe3-979f-8a4f80e149b9",
           "label": "",
           "color": "#171b22",
           "loop": false,
           "soundMode": "both"
         },
         {
-          "id": "15f0cabd-e4c2-4c74-9256-1575101f4bed",
+          "id": "e1d08514-ec53-4a3e-9146-cfff3f37355b",
           "label": "",
           "color": "#171b22",
           "loop": false,
